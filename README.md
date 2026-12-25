@@ -38,3 +38,6 @@ The agent was tested for:
 ## Project Status
 The Saffron Courtyard Restaurant Agent has been built and published using n8n.
 
+## Demo Video
+
+[Watch the Restaurant Agent Demo](https://drive.google.com/file/d/1KMQ7vsw8rDEsQg7HYGP9y6RwiV-eBZLG/view?usp=sharing)
