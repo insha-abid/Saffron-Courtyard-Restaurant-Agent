@@ -22,7 +22,7 @@ An AI-powered restaurant agent built using n8n for Saffron Courtyard, a fictiona
 2. Import the exported workflow JSON.
 3. Configure the required AI model credentials in n8n.
 4. Connect the restaurant Knowledge Base.
-5. Publish the agent and test its responses.
+5. Test the agent before publishing.
 
 ## Knowledge Base
 The project uses the Saffron Courtyard Restaurant Knowledge Base containing menu prices, opening hours, delivery areas, table details and restaurant policies.
@@ -30,14 +30,20 @@ The project uses the Saffron Courtyard Restaurant Knowledge Base containing menu
 ## Testing
 The agent was tested for:
 - Menu and price inquiries.
+- Opening hours.
+- Delivery areas and restrictions.
 - Reservation requests.
+- Double-booking and table availability.
 - Invalid complaint Order IDs.
 - Customer privacy protection.
-- Restaurant information queries.
+- Off-topic questions.
 
 ## Project Status
-The Saffron Courtyard Restaurant Agent has been built and published using n8n.
+The Saffron Courtyard Restaurant Agent has been built and tested using n8n.
 
 ## Demo Video
 
 [Watch the Restaurant Agent Demo](https://drive.google.com/file/d/1KMQ7vsw8rDEsQg7HYGP9y6RwiV-eBZLG/view?usp=sharing)
+
+## Author
+Insha
